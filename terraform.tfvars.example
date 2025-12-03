@@ -1,0 +1,18 @@
+# Copy this file to terraform.tfvars and update with your values
+
+# Basic Configuration (Required)
+aws_region    = "us-east-1"
+bucket_name   = "devops-lab-yourname-123456"  # Must be globally unique
+instance_type = "t2.micro"
+key_pair_name = "your-key-pair-name"  # Your EC2 key pair name
+
+# AWS Academy Configuration (if using AWS Academy Lab)
+use_lab_instance_profile = false  # Set to true to use existing LabInstanceProfile for EC2
+use_lab_role             = false  # Set to true to use existing LabRole for ECS tasks
+
+# TIO2: ECS Configuration (Optional - enable after completing TIO1)
+enable_ecs    = false  # Set to true to create ECS cluster, ALB, and target group
+ecr_image_uri = ""     # Set after pushing image to ECR (e.g., "123456789012.dkr.ecr.us-east-1.amazonaws.com/helloworld:v1")
+
+# TIO3b: CodeCommit Configuration (Optional - enable after completing TIO2)
+enable_codecommit = false  # Set to true to create CodeCommit repository
